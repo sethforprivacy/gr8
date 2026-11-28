@@ -6,6 +6,23 @@ for versioning, release gates, and optional machine-readable specs in [`releases
 
 ---
 
+## [1.6.0](https://github.com/kindlingai/gr8/compare/v1.5.0...v1.6.0) (2026-11-28)
+
+
+### Features
+
+* **bench:** add tts_bench streaming speech benchmark ([#642](https://github.com/kindlingai/gr8/issues/642)) ([4fd8dd9](https://github.com/kindlingai/gr8/commit/4fd8dd97080e5343a2d8a81c5b9007e63dbd7a27))
+* **engine:** add GR8_SPIN_TIMEOUT_S runtime knob for GPU peer-wait spin cap ([#647](https://github.com/kindlingai/gr8/issues/647)) ([08b63ea](https://github.com/kindlingai/gr8/commit/08b63ea151de57fe55ea4fa7201fa49f3d46b512))
+* **ernie55:** add ERNIE-5.5-Flash engine for 1x Spark TP=1 and 1x RTX 5090 hybrid offload ([#648](https://github.com/kindlingai/gr8/issues/648)) ([8126f56](https://github.com/kindlingai/gr8/commit/8126f56d8f603647701a4ccc6c963c9b4f5c562a))
+* **frontend,protocol:** add /v1/audio/speech and voices ([#643](https://github.com/kindlingai/gr8/issues/643)) ([ef8d574](https://github.com/kindlingai/gr8/commit/ef8d5741b2b58ac65f376e0611ef642fdf5a73ab))
+* **ink2:** layer-wise streaming MXFP8 MoE prefill and shared prefill buffers ([#640](https://github.com/kindlingai/gr8/issues/640)) ([2c221e9](https://github.com/kindlingai/gr8/commit/2c221e984112e9f1081b4f5a9555600239072f19))
+* native exlr8 v4 matrices metadata and int8 gG dense kernels ([#646](https://github.com/kindlingai/gr8/issues/646)) ([187bac8](https://github.com/kindlingai/gr8/commit/187bac81c4ff7fe7a14e2a2089f9e57ec2a19e80))
+
+
+### Bug Fixes
+
+* **launch:** refuse bare GR8_* engine knobs in environment and config files ([#645](https://github.com/kindlingai/gr8/issues/645)) ([74cfca4](https://github.com/kindlingai/gr8/commit/74cfca467e39a3728dd6a870843bb853b6a61769))
+
 ## [1.5.0](https://github.com/kindlingai/gr8/compare/v1.4.0...v1.5.0) (2026-11-27)
 
 
